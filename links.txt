@@ -1,0 +1,17 @@
+main page:
+https://doc.gold.ac.uk/usr/414/
+
+about page:
+https://doc.gold.ac.uk/usr/414/about
+
+contact page:
+https://doc.gold.ac.uk/usr/414/contact
+
+time and date page:
+https://doc.gold.ac.uk/usr/414/date
+
+welcome page:
+https://doc.gold.ac.uk/usr/414/welcome/
+
+customisable welcome page:
+https://doc.gold.ac.uk/usr/414/welcome/ "insert name in url" 
