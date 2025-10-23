@@ -15,9 +15,22 @@ const chain2 = (req, res, next) => {
     next()
 };
 
-const chainRes = (req, res) => {
-    res.send(`<h>these are your preferred languages:</h> <p>${langPref}</p?`)
-};
+const chainRes = (req, res) => res.send(
+    `<!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <!-- <script src="index.js"></script> -->
+        <link rel="stylesheet" href="/style.css">
+        <title>about</title>
+    </head>
+    <body>
+        <h1>these are your preferred languages:</h1> 
+        <p>${langPref}</p>
+    </body>
+    </html>`
+);
 
 router.get("/chain", [chain1, chain2, chainRes]); 
 
