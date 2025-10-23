@@ -15,3 +15,6 @@ https://doc.gold.ac.uk/usr/414/welcome/
 
 customisable welcome page:
 https://doc.gold.ac.uk/usr/414/welcome/ "insert name in url" 
+
+chaining example page: 
+https://doc.gold.ac.uk/usr/414/chain

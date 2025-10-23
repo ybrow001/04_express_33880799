@@ -1,26 +1,18 @@
-// Set up express
+// set up express
 const express = require("express");
 const app = express();
 const port = 8000; 
 
+// include own route modules
 const mainRoutes = require("./routes/main");
 const dateRoute = require("./routes/date");
+const chainRoute = require("./routes/chain");
 
-// Handle the routes
-// first so it doesn't try to find date.js in main.js
+// handle the routes
 app.use("/", mainRoutes);
 app.use("/", dateRoute);
+app.use("/", chainRoute);
 
-// app.use((req, res, next) => {
-//     console.log("hi :)");
-//     next()
-// })
-// app.use((req, res, next) => {
-//     console.log("some middleware processing could be included here.");
-//     next()
-// })
-// app.use("/chain", mainRoutes); // use /chain route after running the prev processes
-
-// Start listening for HTTP requests
+// start listening for HTTP requests
 app.listen(port, 
     () => console.log(`Node server is running on port ${port}...`));
